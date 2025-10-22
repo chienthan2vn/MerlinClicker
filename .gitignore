@@ -1,0 +1,43 @@
+# PyInstaller build artifacts
+build/
+dist/
+*.spec
+
+# Executable files
+*.exe
+*.msi
+*.msm
+*.msp
+*.dll
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+ENV.bak/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Project specific
+# Add any other project-specific files you don't want in git
